@@ -4,8 +4,25 @@
 
 int main(void)
 {
-    int i;
     int data[NUM];
-    /* TODO: 10個の整数を読み込み、平均値を計算して %.2f で表示 */
+    int sum = 0;
+    double avg;
+
+    scanf("%d", &data[0]);
+
+    for (int i = 1; i < NUM; i++)
+    {
+        scanf(",%d", &data[i]);
+    }
+
+    for (int i = 0; i < NUM; i++)
+    {
+        sum += data[i];
+    }
+
+    avg = (double)sum / NUM;
+
+    printf("%.2f", avg);
+
     return 0;
 }
